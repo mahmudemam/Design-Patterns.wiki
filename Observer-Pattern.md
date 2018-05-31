@@ -1,8 +1,9 @@
-# Definition
+# Definition (A subject for observation)
 Defines a one-to-many relationship dependency between objects, so that when one object changes state, all its dependents are notified and updated automatically.
 
 ![](https://github.com/mahmudemam/Design-Patterns/blob/master/Observer-Pattern.png)
 
+- Subject is also known as Observabele
 - Subject interface is the one whose state is changing, Observer interface is the one who is interested in the state changed of the Subject "a one-to-many relationship"
 
 # Design principles used:
