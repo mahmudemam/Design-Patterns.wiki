@@ -13,3 +13,7 @@ Where’s the “inversion” in Dependency Inversion Principle?
 The “inversion” in the name Dependency Inversion Principle is there because it inverts the way you typically might think about your OO design. Look at the previous diagram, notice that the low-level components now depend on a higher level abstraction.
 
 Likewise, the high-level component is also tied to the same abstraction. So, the top-to-bottom dependency chart we drew a couple of pages back has inverted itself, with both high-level and low-level modules now depending on the abstraction.
+
+# Guidelines to follow
+
+![](https://github.com/mahmudemam/Design-Patterns/blob/master/principles/dependency-inversion/guidelines-to-follow.png)
